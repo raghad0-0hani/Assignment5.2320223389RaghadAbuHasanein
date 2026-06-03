@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>TechLaunch | Modern Web Dev Platform</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="landing.css">
+    <!-- Google Fonts for modern typography -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVIGATION (Flex) ========== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-rocket"></i>
+                <span>TechLaunch</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn-outline-light">Sign In</a>
+                <a href="#" class="btn-primary-small">Get Started</a>
+            </div>
+            <div class="mobile-menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION (Grid + Flex) ========== -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="badge">
+                    <i class="fas fa-crown"></i> Next-gen platform
+                </div>
+                <h1>Build Something <span class="gradient-text">Amazing</span></h1>
+                <p class="hero-desc">The modern platform for web developers. Ship faster, scale better, and delight your
+                    users.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary">Get Started <i class="fas fa-arrow-right"></i></a>
+                    <a href="#" class="btn-secondary">Learn More</a>
+                </div>
+                <div class="stats-row">
+                    <div class="stat">
+                        <span class="stat-number">10k+</span>
+                        <span class="stat-label">Active developers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">Uptime SLA</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3x</span>
+                        <span class="stat-label">Faster deploys</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-path">deploy.yml</span>
+                    </div>
+                    <div class="code-body">
+                        <pre><code><span class="code-key">name</span>: Deploy to Cloud
+<span class="code-key">on</span>: push
+<span class="code-key">jobs</span>:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: npm run build
+      - run: npx deploy</code></pre>
+                    </div>
+                </div>
+                <div class="floating-shape"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US (Grid Cards) ========== -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Core benefits</span>
+                <h2>Everything you need to build modern websites</h2>
+                <p>Designed for developers who demand speed, security, and simplicity.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Lightning Fast</h3>
+                    <p>Optimized performance that loads in milliseconds. Your users will love the speed.</p>
+                    <div class="feature-link"><a href="#">Learn more →</a></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Secure by Default</h3>
+                    <p>Enterprise-grade security built into every layer. Sleep well at night.</p>
+                    <div class="feature-link"><a href="#">Learn more →</a></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h3>Easy to Deploy</h3>
+                    <p>One-click deployment to any cloud provider. No DevOps experience needed.</p>
+                    <div class="feature-link"><a href="#">Learn more →</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS / REVIEWS (CSS Grid, card layout) ========== -->
+    <section class="reviews-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-tag">What People Say</span>
+                <h2>Trusted by developers worldwide</h2>
+                <p>Real stories from real teams who ship faster with TechLaunch.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">“This platform changed how we build products. Our development time was cut in
+                        half.”</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">SJ</div>
+                        <div class="reviewer-info">
+                            <strong>Sarah Johnson</strong>
+                            <span>CTO, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">“The best developer experience I've ever had. Clean, intuitive, and
+                        powerful.”</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">AH</div>
+                        <div class="reviewer-info">
+                            <strong>Ahmed Hassan</strong>
+                            <span>Lead Developer, StartupXYZ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="review-text">“We migrated our entire infrastructure in a weekend. Incredible
+                        documentation!”</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">MG</div>
+                        <div class="reviewer-info">
+                            <strong>Maria Garcia</strong>
+                            <span>Founder, WebFlow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-cta">
+                <a href="#" class="btn-outline-dark">Read all reviews <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION (Grid + Flex) ========== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag light">Get in touch</span>
+                    <h2>Let’s talk about your next project</h2>
+                    <p>Our team is ready to help you scale. Reach out for demos, enterprise plans, or technical
+                        questions.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@techlaunch.dev</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+1 (555) 987-1234</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>San Francisco, CA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Full name</label>
+                                <input type="text" placeholder="Alex Johnson">
+                            </div>
+                            <div class="input-group">
+                                <label>Email address</label>
+                                <input type="email" placeholder="alex@company.com">
+                            </div>
+                        </div>
+                        <div class="input-group full">
+                            <label>Message</label>
+                            <textarea rows="4" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER (CSS Grid + Flex) ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo logo-footer">
+                        <i class="fas fa-rocket"></i>
+                        <span>TechLaunch</span>
+                    </div>
+                    <p>The modern platform for web developers who value speed, security, and simplicity. Founded in
+                        2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">API Status</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay updated</h4>
+                    <p>Get the latest news and product updates.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 TechLaunch. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
